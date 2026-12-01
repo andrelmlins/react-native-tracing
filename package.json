@@ -15,8 +15,8 @@
     "rn-contact-tracing": "https://github.com/MohGovIL/rn-contact-tracing.git#master"
   },
   "devDependencies": {
-    "@babel/core": "^7.10.5",
-    "@babel/runtime": "^7.10.5",
+    "@babel/core": "^7.29.6",
+    "@babel/runtime": "^7.26.10",
     "@react-native-community/eslint-config": "^2.0.0",
     "babel-jest": "^26.1.0",
     "eslint": "^7.4.0",
